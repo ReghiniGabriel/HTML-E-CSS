@@ -1,0 +1,91 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: gray;
+}
+header{
+    background-color: rgb(10, 124, 29);
+    min-height: 150px;
+
+}
+header > h1{
+
+}
+header > p{
+
+}
+nav{
+    padding: 10px;
+    background-color: rgb(2, 43, 2);
+}
+nav > a{
+    color: green;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+nav > a:hover{
+    text-decoration: underline;
+}
+main{
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+main h2{
+    color: rgb(2, 61, 2);
+    font-weight: normal;
+    background-image: linear-gradient(to right, green, white);
+    text-align: left;
+    text-indent: 10px;
+}
+footer{
+    background-color: rgb(1, 83, 1);
+    padding: 4px;
+    margin: 0px;
+    
+}
+footer > p{
+    color: white;
+    margin: 0px;
+}
+.youtube{
+    background-color: green;
+    
+}
+aside{
+    background-color: green;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+aside > h3{
+    background-color: rgb(2, 70, 2);
+    margin: px;
+    padding: 10px;
+}
+img{
+    max-width: 100%;
+    width: 100%;
+    display: block;
+    margin: auto;
+}
+.youtube {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+}
+
+.youtube iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
