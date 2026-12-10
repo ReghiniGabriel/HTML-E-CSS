@@ -1,0 +1,39 @@
+@charset "UTF-8";
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --cor1: #172D48;
+    --cor2: #FFFFFF;
+    --cor3: #475569;
+    --cor4: #000000;
+}
+
+body{
+    background-color: var(--cor4);
+}
+
+div{
+    height: 100px;
+    width: 40vw;
+    min-width: 90vw;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: var(--cor2);
+    margin: 10px;
+    border-radius: 10px;
+}
+
+footer{
+    padding: 15px;
+    background-color: var(--cor1);
+    color: var(--cor2);
+    border-radius: 8px;
+    text-align: center;
+}
