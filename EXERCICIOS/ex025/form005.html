@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <fieldset>
+            <legend>Genero</legend>
+            <input type="radio" name="genero" id="imasculino"> <label for="imasculino">masculino</label>
+            <input type="radio" name="genero" id="ifeminino"> <label for="ifeminino">feminino</label>
+        </fieldset>
+        <fieldset>
+            <legend>Esportes favoritos</legend>
+            <input type="checkbox" name="basquete" id="ibasquete"> <label for="ibasquete">Basquete</label>
+            <input type="checkbox" name="futebol" id="ifutebol"> <label for="ifutebol">Futebol</label>
+            <input type="checkbox" name="natacao" id="inatacao"> <label for="inatacao">Natacao</label>
+            <input type="checkbox" name="tenis" id="itenis"> <label for="itenis">Tenis</label>
+        </fieldset>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+    </form>
+</body>
+</html>
